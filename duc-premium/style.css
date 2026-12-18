@@ -39,7 +39,15 @@ img{max-width:100%;height:auto}
 .mast nav a[aria-current]:after,.mast nav a:hover:after{width:100%}
 .mast-contact{min-height:45px;padding:0 21px;font-size:clamp(.9375rem,1.04vw,1.0625rem);border-color:#ffffff8f;gap:10px;font-weight:550}
 .mast-contact .i{width:19px;height:19px}
+.language{display:flex;align-items:center;flex:none;gap:1px;border:1px solid #ffffff73;border-radius:99px;padding:3px;color:#e0e1e3;font-size:.8rem;font-weight:650}
+.language a,.language span{display:grid;place-items:center;min-width:31px;min-height:29px;border-radius:99px}
+.language a:hover{color:white;background:#ffffff20}
+.language [aria-current]{background:var(--brand);color:var(--ink)}
 .menu,.mobile-text{display:none}
+@media(min-width:981px){
+ .mast-inner{gap:clamp(12px,1.3vw,22px)}
+ .mast nav{margin-inline:auto}
+}
 
 /* The photography keeps a fixed aspect ratio. Only the skyline and road extend to fill tall screens. */
 .hero{background:#080b0f;color:white;position:relative;isolation:isolate;overflow:hidden;min-height:clamp(max(625px,45.5vw),calc(100svh - var(--band)),max(730px,57vw));display:grid;grid-template-columns:minmax(0,1fr)}
@@ -280,7 +288,10 @@ dialog::backdrop{background:#070a10ad;backdrop-filter:blur(7px)}
 @media(max-width:560px){
  :root{--header:68px}
  .logo{width:139px}
- .mast-inner{gap:14px}
+ .mast .logo{width:clamp(100px,32vw,139px)}
+ .mast-inner{gap:9px}
+ .language{font-size:.7rem;padding:2px}
+ .language a,.language span{min-width:24px;min-height:26px}
  .mast-contact{padding:0 13px;font-size:.8125rem;min-height:37px;gap:7px}
  .mast-contact .i{width:16px;height:16px}
  .mast-contact .desktop-text{display:none}
@@ -347,7 +358,10 @@ dialog::backdrop{background:#070a10ad;backdrop-filter:blur(7px)}
 }
 @media(max-width:380px){
  .logo{width:126px}
- .mast-inner{gap:9px}
+ .mast-inner{gap:7px}
+ .mast-contact .i{display:none}
+ .mast-contact{padding-inline:10px}
+ .mast .menu{width:32px}
  .actions .button{padding-inline:3.55vw}
  .actions .i,.meter{display:none}
  .filters .button{padding:0 12px}
