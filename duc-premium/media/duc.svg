@@ -1,0 +1,12 @@
+<svg viewBox="0 0 228 45" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DUC Drivers Financing">
+  <g transform="translate(10 3.5) skewX(-14)" fill="#fff">
+    <path d="M0 0H28C38 0 42 5 42 15V23C42 33 37 38 27 38H0V14H12V28H25Q30 28 30 23V15Q30 10 25 10H0Z"/>
+    <path d="M46 0H58V23Q58 28 63 28H70Q75 28 75 23V0H87V24Q87 38 73 38H60Q46 38 46 24Z"/>
+    <path d="M132 0V10H109Q103 10 103 16V22Q103 28 109 28H132V38H106Q91 38 91 23V15Q91 0 106 0Z"/>
+    <path fill="#ff6b26" d="M136 0H143V38H136Z"/>
+  </g>
+  <g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="700">
+    <text x="162" y="19" textLength="65" lengthAdjust="spacing">DRIVERS</text>
+    <text x="158" y="34" textLength="69" lengthAdjust="spacing">FINANCING</text>
+  </g>
+</svg>
